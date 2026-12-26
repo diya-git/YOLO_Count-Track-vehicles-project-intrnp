@@ -352,6 +352,7 @@ while True:
 # CLEANUP
 # --------------------------------------------------
 
+
 video.release()
 cv2.destroyAllWindows()
 
